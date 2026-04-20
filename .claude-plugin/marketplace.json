@@ -1,0 +1,14 @@
+{
+  "name": "my-local-plugins",
+  "version": "1.0.0",
+  "description": "A collection of my custom Claude Code plugins.",
+  "owner": { "name": "xiachao.zhao" },
+  "plugins": [
+    {
+      "name": "my-fix-bug-plugin",
+      "version": "1.0.0",
+      "description": "My custom multi-agent workflow to fix bugs automatically.",
+      "source": "./my-fix-bug-plugin"
+    }
+  ]
+}

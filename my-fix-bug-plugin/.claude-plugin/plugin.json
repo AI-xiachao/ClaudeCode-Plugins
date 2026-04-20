@@ -1,0 +1,8 @@
+{
+  "name": "my-fix-bug-plugin",
+  "version": "1.0.1",
+  "description": "A custom multi-proxy plugin for fulfilling requirements/fixing bugs.",
+  "author": {
+    "name": "xiachao.zhao"
+  }
+}
